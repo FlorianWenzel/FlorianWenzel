@@ -4,4 +4,3 @@ CTO at [BITS GmbH](https://www.mybits.de) in Munich. Software architect, fullsta
 
 - 🛠️ Kubernetes · Talos · ArgoCD · GitOps · TypeScript
 - ✍️ I write about platform engineering and honest tool tradeoffs at **[flos.life](https://flos.life)**
-- 🎓 Teaching operating systems, computer networks and distributed systems at IU International University
